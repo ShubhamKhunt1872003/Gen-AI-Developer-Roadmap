@@ -1,0 +1,82 @@
+[
+  {
+    "company": "Tech Innovators Inc.",
+    "role": "Software Engineer",
+    "url": "https://www.techinnovators.com/careers/software-engineer",
+    "status": "applied",
+    "applied_on": "2026-06-15",
+    "salary_min": 85000,
+    "salary_max": 95000,
+    "notes": "Excited about the opportunity to work on cutting-edge technology. The interview process was smooth, and the team seems very collaborative."
+  },
+  {
+    "company": "Creative Solutions Ltd.",
+    "role": "Data Analyst",
+    "url": "https://www.creativesolutions.com/jobs/data-analyst",
+    "status": "interview",
+    "applied_on": "2026-06-10",
+    "salary_min": 70000,
+    "salary_max": 80000,
+    "notes": "The company has a strong focus on data-driven decision-making. Looking forward to the interview next week."
+  },
+  {
+    "company": "Global Tech Enterprises",
+    "role": "DevOps Engineer",
+    "url": "https://www.globaltech.com/careers/devops-engineer",
+    "status": "offer",
+    "applied_on": "2026-05-20",
+    "salary_min": 90000,
+    "salary_max": 100000,
+    "notes": "Received an offer with a competitive salary and benefits package. Considering the offer carefully before making a decision."
+  },
+  {
+    "company": "NextGen Software Solutions",
+    "role": "Frontend Developer",
+    "url": "https://www.nextgensoftware.com/careers/frontend-developer",
+    "status": "rejected",
+    "applied_on": "2026-06-01",
+    "salary_min": 75000,
+    "salary_max": 85000,
+    "notes": "Unfortunately, I was not selected for the position. The feedback provided was constructive, and I will use it to improve my skills for future applications."
+  },
+  {
+    "company": "InnovateX",
+    "role": "UX Designer",
+    "url": "https://www.innovatex.com/careers/ux-designer",
+    "status": "applied",
+    "applied_on": "2026-06-20",
+    "salary_min": 80000,
+    "salary_max": 90000,
+    "notes": "Excited about the opportunity to work on user experience design. The application process was straightforward, and I'm looking forward to the next steps."
+  },
+  {
+    "company": "Data Insights Corp.",
+    "role": "Machine Learning Engineer",
+    "url": "https://www.datainsights.com/careers/machine-learning-engineer",
+    "status": "interviewed",
+    "applied_on": "2027-12-12",
+    "salary_min": 195000,
+    "salary_max": 105000,
+    "notes": "The company has a strong focus on AI and machine learning. The interview process is scheduled for next week, and I'm preparing thoroughly."
+  },
+  {
+    "company": "Cloud Solutions Ltd.",
+    "role": "Cloud Architect",
+    "url": "https://www.cloudsolutions.com/careers/cloud-architect",
+    "status": "offered",
+    "applied_on": "2027-12-01",
+    "salary_min": 130000,
+    "salary_max": 150000,
+    "notes": "Received an offer with a competitive salary and benefits package. Considering the offer carefully before making a decision."
+  },
+  {
+    "company": "AI Innovations",
+    "role": "AI Research Scientist",
+    "url": "https://www.aiinnovations.com/careers/ai-research-scientist",
+    "status": "applied",
+    "applied_on": "2027-12-05",
+    "salary_min": 150000,
+    "salary_max": 140000,
+    "notes": "Excited about the opportunity to work on cutting-edge AI research. The application process was smooth, and I'm looking forward to the next steps."
+  }
+]
