@@ -1,0 +1,14 @@
+[
+  {
+    "company": "XYZ",
+    "status": "applied",
+    "role": "CEO",
+    "id": 296
+  },
+  {
+    "id": 831,
+    "company": "apple",
+    "status": "interview",
+    "role": "CEO"
+  }
+]
