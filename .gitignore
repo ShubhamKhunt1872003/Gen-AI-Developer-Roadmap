@@ -1,0 +1,6 @@
+# Python bytecode caches (regenerated on every run)
+__pycache__/
+*.py[cod]
+
+# pytest cache
+.pytest_cache/
