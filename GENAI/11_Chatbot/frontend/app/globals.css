@@ -1,0 +1,200 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Design tokens
+
+   Declared in @theme so Tailwind generates utilities from them: `--color-surface`
+   becomes bg-surface, text-surface, border-surface. One definition, used
+   everywhere -- change the accent here and the whole app follows.
+--------------------------------------------------------------------------- */
+@theme {
+  --color-canvas: #09090b;
+  --color-surface: #121215;
+  --color-surface-raised: #18181c;
+  --color-line: #27272d;
+  --color-line-soft: #1e1e23;
+
+  --color-ink: #ededf0;
+  --color-ink-dim: #a1a1aa;
+  --color-ink-faint: #6b6b76;
+
+  --color-accent: #6366f1;
+  --color-accent-soft: #818cf8;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  /* A faint wash of accent in the top corners, so a very dark UI still has
+     some depth instead of reading as a flat black rectangle. */
+  background-image:
+    radial-gradient(60rem 40rem at 15% -10%, rgb(99 102 241 / 0.07), transparent 70%),
+    radial-gradient(50rem 30rem at 95% 0%, rgb(139 92 246 / 0.05), transparent 70%);
+  background-attachment: fixed;
+}
+
+/* --------------------------------------------------------------- scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e2e36;
+  border: 3px solid transparent;
+  background-clip: content-box;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #44444f;
+  background-clip: content-box;
+}
+
+/* -------------------------------------------------------------- animations */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Messages arrive rather than appear. Short enough not to feel slow when a
+   whole history loads at once. */
+.animate-rise {
+  animation: rise 0.22s ease-out both;
+}
+
+@keyframes caret {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.15;
+  }
+}
+
+.animate-caret {
+  animation: caret 1s ease-in-out infinite;
+}
+
+/* ------------------------------------------------------- markdown + code
+   Styling for assistant answers, which arrive as Markdown. Scoped under
+   .prose-chat so it cannot leak into the rest of the UI.
+--------------------------------------------------------------------------- */
+.prose-chat {
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.prose-chat > * + * {
+  margin-top: 0.75rem;
+}
+
+.prose-chat h1,
+.prose-chat h2,
+.prose-chat h3 {
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 1.25rem;
+}
+
+.prose-chat h1 { font-size: 1.125rem; }
+.prose-chat h2 { font-size: 1.05rem; }
+.prose-chat h3 { font-size: 0.95rem; }
+
+.prose-chat ul,
+.prose-chat ol {
+  padding-left: 1.25rem;
+}
+
+.prose-chat ul { list-style: disc; }
+.prose-chat ol { list-style: decimal; }
+
+.prose-chat li + li {
+  margin-top: 0.25rem;
+}
+
+.prose-chat a {
+  color: var(--color-accent-soft);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose-chat blockquote {
+  border-left: 2px solid var(--color-line);
+  padding-left: 0.75rem;
+  color: var(--color-ink-dim);
+}
+
+.prose-chat table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.prose-chat th,
+.prose-chat td {
+  border: 1px solid var(--color-line);
+  padding: 0.35rem 0.6rem;
+  text-align: left;
+}
+
+.prose-chat th {
+  background: rgb(255 255 255 / 0.03);
+  font-weight: 600;
+}
+
+/* Inline code only: the :not() keeps these rules off fenced blocks, which get
+   their own padded container from the Markdown component. */
+.prose-chat :not(pre) > code {
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  background: rgb(255 255 255 / 0.07);
+  border: 1px solid var(--color-line);
+  border-radius: 0.3rem;
+  padding: 0.1rem 0.3rem;
+}
+
+.prose-chat pre {
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+
+/* highlight.js tokens, hand-picked rather than importing a full theme: only
+   these classes ever appear, and a whole stylesheet for six rules is waste. */
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal        { color: #c084fc; }
+.hljs-string,
+.hljs-regexp         { color: #86efac; }
+.hljs-title,
+.hljs-title.function_,
+.hljs-section        { color: #7dd3fc; }
+.hljs-number         { color: #fdba74; }
+.hljs-comment        { color: #6b6b76; font-style: italic; }
+.hljs-attr,
+.hljs-attribute,
+.hljs-variable,
+.hljs-params         { color: #f0abfc; }
+.hljs-built_in,
+.hljs-type           { color: #fca5a5; }

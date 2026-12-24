@@ -1,0 +1,11 @@
+# Backend dependencies. Install with: pip install -r requirements.txt
+fastapi>=0.121.0
+uvicorn[standard]>=0.38.0
+openai>=3.74.0
+tiktoken>=0.12.0
+python-dotenv>=1.1.0
+pydantic-settings>=2.6.0
+
+# Tests: httpx is what fastapi's TestClient runs on.
+pytest>=9.0.0
+httpx>=0.28.0
