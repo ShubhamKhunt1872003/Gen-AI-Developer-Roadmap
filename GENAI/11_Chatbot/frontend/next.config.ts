@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 const API_URL = process.env.API_URL ?? "http://127.0.0.1:8000";
 
 const nextConfig: NextConfig = {
+  /** Emit .next/standalone, the self-contained server the Dockerfile runs. */
+  output: "standalone",
+
   /**
    * The floating dev badge sits in the bottom-left corner, directly on top of
    * this app's sidebar controls. Dev-only UI, so turning it off costs nothing.
