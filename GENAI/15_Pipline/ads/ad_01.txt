@@ -1,0 +1,16 @@
+Working Student Python Development (m/f/d)
+
+Lumora Analytics GmbH is looking for a working student to support our data team in Berlin.
+
+Your tasks:
+- Build small Python scripts that clean our data
+- Write SQL queries for weekly reports
+- Help us test new features
+
+What you bring:
+- Enrolled at a university
+- Good knowledge of Python and SQL
+- First experience with Git
+
+We offer 20 hours per week, flexible times and free coffee.
+Apply at jobs@lumora-analytics.example

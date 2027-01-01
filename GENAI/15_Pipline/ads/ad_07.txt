@@ -1,0 +1,10 @@
+Data Engineer / Cloud (m/f/d) in Frankfurt am Main or Stuttgart
+
+Our client, a large insurance company, is looking for support. Your employer will be us: Quellwerk Consulting GmbH.
+
+Must have: Apache Spark, Python, SQL
+Nice to have: Airflow, Azure
+Languages: German C1, English B2
+
+Permanent contract. Two days of home office per week.
+Reference number: QW-2291

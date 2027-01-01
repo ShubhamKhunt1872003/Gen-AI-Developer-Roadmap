@@ -1,0 +1,9 @@
+Junior Backend Engineer
+
+Do you love clean APIs? So do we!
+
+At Nordpfad Logistics we build the software that moves 40,000 parcels a day. Our team of 8 sits in Hamburg, close to the harbour.
+
+You will design REST APIs with FastAPI, work with PostgreSQL and ship your code with Docker. You know Python well and you are not afraid of reading other people's code.
+
+Full-time, 30 days of holiday, start: as soon as possible.

@@ -1,0 +1,9 @@
+Senior role? No! We want beginners.
+
+Fjordlicht Software is opening a trainee programme for QA engineers. During the first 3 months you learn everything about software testing. After that you join one of our teams in Bremen.
+
+You don't need to know any programming language yet. We will teach you Python, Pytest and Selenium from zero.
+
+What matters to us: you are patient, you like details and you ask questions.
+
+Start date: 1 April

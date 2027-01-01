@@ -1,0 +1,16 @@
+Werkstudent Datenanalyse (m/w/d)
+
+Die Talblick Energie AG sucht ab sofort eine Werkstudentin oder einen Werkstudenten für unser Büro in München.
+
+Deine Aufgaben:
+- Auswertung von Verbrauchsdaten
+- Erstellung von Dashboards in Power BI
+- Unterstützung des Teams bei Präsentationen
+
+Dein Profil:
+- Studium der Informatik, Mathematik oder Wirtschaftsinformatik
+- Sehr gute Kenntnisse in Excel und SQL
+- Grundkenntnisse in Python sind ein Plus
+- Gute Deutschkenntnisse
+
+Wir bieten 16 Euro pro Stunde und ein Deutschlandticket.

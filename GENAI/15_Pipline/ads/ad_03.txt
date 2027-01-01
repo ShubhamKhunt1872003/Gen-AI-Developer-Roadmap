@@ -1,0 +1,17 @@
+AI Engineer Intern - 6 months
+
+Company: Brightfern AI
+
+We build chatbots for dentists. Yes, really!
+
+You will
+* improve our prompts and measure the results
+* build a RAG pipeline with LangChain
+* connect our bot to new tools using function calling
+
+You need
+* solid Python skills
+* some experience with LLM APIs
+* curiosity
+
+Paid internship. Send us your CV and one project you are proud of.

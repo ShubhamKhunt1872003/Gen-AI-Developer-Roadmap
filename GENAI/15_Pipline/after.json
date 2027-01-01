@@ -1,0 +1,107 @@
+{
+    "ad_01.txt": {
+        "title": "Working Student Python Development",
+        "company": "Lumora Analytics GmbH",
+        "location": "Berlin",
+        "skills": [
+            "Python",
+            "SQL",
+            "Git"
+        ]
+    },
+    "ad_02.txt": {
+        "title": "Junior Backend Engineer",
+        "company": "Nordpfad Logistics",
+        "location": "Hamburg",
+        "skills": [
+            "FastAPI",
+            "PostgreSQL",
+            "Docker",
+            "Python",
+            "REST"
+        ]
+    },
+    "ad_03.txt": {
+        "title": "AI Engineer Intern",
+        "company": "Brightfern AI",
+        "location": null,
+        "skills": [
+            "Python",
+            "LangChain",
+            "RAG",
+            "LLM APIs",
+            "function calling"
+        ]
+    },
+    "ad_04.txt": {
+        "title": "Werkstudent Datenanalyse",
+        "company": "Talblick Energie AG",
+        "location": "München",
+        "skills": [
+            "Excel",
+            "SQL",
+            "Power BI"
+        ]
+    },
+    "ad_05.txt": {
+        "title": "Machine Learning Engineer",
+        "company": "Kestrel Vision",
+        "location": "Cologne",
+        "skills": [
+            "PyTorch",
+            "Python",
+            "Docker",
+            "Kubernetes",
+            "AWS"
+        ]
+    },
+    "ad_06.txt": {
+        "title": "Frontend Developer",
+        "company": "Pixelkiosk",
+        "location": "Remote",
+        "skills": [
+            "React",
+            "TypeScript",
+            "CSS"
+        ]
+    },
+    "ad_07.txt": {
+        "title": "Data Engineer / Cloud",
+        "company": "Quellwerk Consulting GmbH",
+        "location": "Frankfurt am Main",
+        "skills": [
+            "Apache Spark",
+            "Python",
+            "SQL"
+        ]
+    },
+    "ad_08.txt": {
+        "title": "Office Assistant",
+        "company": "Sonnenhof Cleaning Services",
+        "location": "Leipzig",
+        "skills": [
+            "Word",
+            "Excel"
+        ]
+    },
+    "ad_09.txt": {
+        "title": "Praktikum Softwareentwicklung",
+        "company": "Team11 GmbH",
+        "location": "Dresden",
+        "skills": [
+            "Kotlin",
+            "Firebase",
+            "automated testing"
+        ]
+    },
+    "ad_10.txt": {
+        "title": "QA Engineer Trainee",
+        "company": "Fjordlicht Software",
+        "location": "Bremen",
+        "skills": [
+            "Python",
+            "Pytest",
+            "Selenium"
+        ]
+    }
+}

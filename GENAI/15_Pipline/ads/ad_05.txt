@@ -1,0 +1,19 @@
+Machine Learning Engineer (all genders)
+
+ABOUT US
+Kestrel Vision was founded in 2017 in Zurich. Today more than 120 people work with us, and our customers come from 14 countries. We were named "Startup of the Year" in 2021 and we still eat lunch together every Friday.
+
+ABOUT THE ROLE
+For our new office in Cologne we are looking for a Machine Learning Engineer. You will train models that find damage on wind turbines in drone pictures. You will work closely with our product team in Zurich and travel there about twice a year.
+
+WHAT YOU WILL DO
+Train and evaluate image models. Bring them into production. Watch their quality over time. Explain your results to people who are not engineers.
+
+WHAT WE EXPECT
+At least two years of experience with PyTorch. Strong Python. You have worked with Docker and ideally with Kubernetes. Experience with AWS is nice to have, but we will teach you. Fluent English, German is not needed.
+
+WHAT YOU GET
+A salary between 62,000 and 75,000 euros, a budget of 1,500 euros for learning, a modern laptop, a company bike and a dog-friendly office.
+
+HOW TO APPLY
+Write to Mara from our people team. No cover letter, please. We answer within one week.

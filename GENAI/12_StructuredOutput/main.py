@@ -44,29 +44,34 @@ def parse_json_array(text):
     return json.loads(text[start:end + 1])
 
 
-response = client.responses.create(
-    model="qwen/qwen3.8-27b",
-    input=PROMPT,
-    max_output_tokens=900,  # free tier allows 1000 output tokens per minute
-)
+def main():
+    response = client.responses.create(
+        model="qwen/qwen3.8-27b",
+        input=PROMPT,
+        max_output_tokens=900,  # free tier allows 1000 output tokens per minute
+    )
 
-print("=== RAW RESPONSE ===\n")
-print(response.output_text)
+    print("=== RAW RESPONSE ===\n")
+    print(response.output_text)
 
-job_ads = parse_json_array(response.output_text)
+    job_ads = parse_json_array(response.output_text)
 
-# Validate one ad at a time, so a broken ad does not reject the good ones
-print("\n=== VALIDATION ===\n")
-valid_ads = []
-for number, data in enumerate(job_ads, start=1):
-    try:
-        job_ad = JobAd.model_validate(data)
-        valid_ads.append(job_ad)
-        print(f"Job Ad {number}: VALID - {job_ad.title} at {job_ad.company}")
-    except ValidationError as error:
-        print(f"Job Ad {number}: INVALID")
-        for issue in error.errors():
-            field = ".".join(str(part) for part in issue["loc"]) or "(whole ad)"
-            print(f"   {field}: {issue['msg']}")
+    # Validate one ad at a time, so a broken ad does not reject the good ones
+    print("\n=== VALIDATION ===\n")
+    valid_ads = []
+    for number, data in enumerate(job_ads, start=1):
+        try:
+            job_ad = JobAd.model_validate(data)
+            valid_ads.append(job_ad)
+            print(f"Job Ad {number}: VALID - {job_ad.title} at {job_ad.company}")
+        except ValidationError as error:
+            print(f"Job Ad {number}: INVALID")
+            for issue in error.errors():
+                field = ".".join(str(part) for part in issue["loc"]) or "(whole ad)"
+                print(f"   {field}: {issue['msg']}")
 
-print(f"\n{len(valid_ads)} valid, {len(job_ads) - len(valid_ads)} invalid, {len(job_ads)} total")
+    print(f"\n{len(valid_ads)} valid, {len(job_ads) - len(valid_ads)} invalid, {len(job_ads)} total")
+
+
+if __name__ == "__main__":
+    main()

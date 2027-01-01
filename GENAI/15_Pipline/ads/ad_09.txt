@@ -1,0 +1,10 @@
+Praktikum Softwareentwicklung
+
+Du willst echten Code schreiben und nicht nur Kaffee kochen? Dann komm zu uns!
+
+Wir sind ein junges Team aus Dresden Team11 GmbH und entwickeln eine App für Bäckereien. Bei uns arbeitest du mit Kotlin und Firebase und lernst, wie man automatische Tests schreibt.
+
+Dauer: 3 bis 6 Monate
+Vergütung: 1.200 Euro im Monat
+
+Bewirb dich bei Jonas, Telefon 0351 000000.
