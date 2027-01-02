@@ -1,12 +1,21 @@
 import json
 import sys
+import time
 from pathlib import Path
+from sqlmodel import SQLModel, Session
+from database import engine
+from models import JobAds
+
+SQLModel.metadata.create_all(engine)
 
 # "12_StructuredOutput" starts with a number, so it can't be imported by name.
 # Adding the folder to Python's search path lets us import its main.py instead.
 sys.path.insert(0, str(Path(__file__).parent.parent / "12_StructuredOutput"))
 
-from main import JobAd, client, parse_json_array
+from main import JobAd, client
+
+MAX_ATTEMPTS = 3
+
 
 
 def get_prompt(file_content):
@@ -48,7 +57,7 @@ def load(folder):
     
 def extract(text):
     if not text.strip():
-        raise ValueError("empty file")
+        raise EmptyFileError("empty file")
     response = client.responses.create(
                     model="openai/gpt-oss-120b",
                     input=get_prompt(text),
@@ -62,22 +71,29 @@ def extract(text):
 def main():
     saved, failed = [], []
 
-    for path in load("ads"):
-        try:
-            job = extract(path.read_text(encoding="utf-8"))
-            saved.append((path.name, job))
-            print("OK    ", path.name, job)
-        except Exception as e:
-            failed.append(path.name)
-            print("FAILED", path.name, e)
-
+    with Session(engine) as session:
+        for path in load("ads"):
+            for attempt in range(MAX_ATTEMPTS):
+                try:
+                    job = extract(path.read_text(encoding="utf-8"))
+                    session.merge(JobAds(file_name=path.name, **job.model_dump(mode="json")))
+                    saved.append((path.name, job))
+                    print("OK    ", path.name, job)
+                    break
+                except Exception as e:
+                    if attempt == MAX_ATTEMPTS - 1:
+                        failed.append(path.name)
+                        session.rollback()
+                        print("FAILED", path.name, e)
+                    else:
+                        wait = 2 ** (attempt + 1)  # 2s, then 4s
+                        print(f"RETRY  {path.name} in {wait}s: {e}")
+                        time.sleep(wait)
     jobs = {name:job.model_dump(mode="json") for name, job in saved}
     Path("after.json").write_text(
         json.dumps(jobs, indent=4, ensure_ascii=False), encoding="utf-8"
     )
-
     print(f"{len(saved)} saved, {len(failed)} failed: {failed}")
-
 
 if __name__ == "__main__":
     main()
